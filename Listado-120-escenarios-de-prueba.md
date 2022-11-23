@@ -7,7 +7,11 @@
 </tr>
 <tr align="center">
 <td>1</td>
-<td>E01</td>
+<td>
+
+[E01](Listado de funcionalidades)
+
+</td>
 <td align="left">
 <ul>
 <li>Iniciar Sesion</li>
