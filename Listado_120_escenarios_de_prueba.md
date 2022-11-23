@@ -22,7 +22,7 @@ Aleatorio
 </td>
 </tr>
 <tr align="center">
-<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">2</a></td>
+<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">1</a></td>
 <td>E02</td>
 <td align="left">
 <ul>
