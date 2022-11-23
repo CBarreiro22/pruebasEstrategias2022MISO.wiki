@@ -7,11 +7,7 @@
 </tr>
 <tr align="center">
 <td>1</td>
-<td>
-
-[E01](Listado de funcionalidades)
-
-</td>
+<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">E01</a></td>
 <td align="left">
 <ul>
 <li>Iniciar Sesion</li>
