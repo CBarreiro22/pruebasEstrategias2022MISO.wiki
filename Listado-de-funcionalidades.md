@@ -11,11 +11,21 @@
 </tr>
 <tr align="center">
 <td> 2 </td>
+<td>Editar Post</td>
+<td align="justify">Modificar un post o documento existente en la plataforma Ghost en el título o en el contenido.</td>
+</tr>
+<tr align="center">
+<td> 3 </td>
+<td>Eliminar Post</td>
+<td align="justify">Borrar un post o documento existente en la plataforma Ghost.</td>
+</tr>
+<tr align="center">
+<td> 4 </td>
 <td>Crear Pagina</td>
 <td align="justify">Crear una nueva pagina para un blog dentro de la aplicacion para ghost</td>
 </tr>
 <tr align="center">
-<td> 3 </td>
+<td> 5 </td>
 <td>Crear Tags</td>
 <td align="justify">Crear un nuevo tags que va ser usado para distinguir paginas y post dentro de ghost</td>
 </tr>
