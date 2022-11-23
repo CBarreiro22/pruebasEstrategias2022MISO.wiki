@@ -29,4 +29,9 @@
 <td>Crear Tags</td>
 <td align="justify">Crear un nuevo tags que va ser usado para distinguir paginas y post dentro de ghost</td>
 </tr>
+<tr align="center">
+<td> 6 </td>
+<td>Crear Miembro</td>
+<td align="justify">Crear un nuevo miembro dentro de los registros de la aplicacion ghost</td>
+</tr>
 </table>

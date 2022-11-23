@@ -67,14 +67,18 @@ Aleatorio
 <td>Aleatorio   </td>
 </tr>
 <tr align="center">
-<td></td>
+<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">6</a></td>
 <td>E05</td>
 <td align="left">
 <ul>
-<li></li>
+<li>Iniciar Sesion</li>
+<li>Seleccionar Miembro</li>
+<li>Seleccionar Nuevo Miembro</li>
+<li>Seleccionar y escribir en el input de email texto que no tiene formato email</li>
+<li>Seleccionar el boton save</li>
 </ul>
 </td>
-<td></td>
+<td>Aleatorio</td>
 </tr>
 <tr align="center">
 <td></td>
