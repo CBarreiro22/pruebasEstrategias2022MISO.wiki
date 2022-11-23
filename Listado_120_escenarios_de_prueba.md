@@ -64,7 +64,7 @@ Aleatorio
 <li>Seleccionar Preview</li>
 </ul>
 </td>
-<td>Aleatorio</td>
+<td>Aleatorio   </td>
 </tr>
 <tr align="center">
 <td></td>
