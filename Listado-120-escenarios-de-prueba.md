@@ -6,8 +6,8 @@
 <th><center>Estrategia Generacion Datos</center></th>
 </tr>
 <tr align="center">
-<td>1</td>
-<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">E01</a></td>
+<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">1</a></td>
+<td>E01</td>
 <td align="left">
 <ul>
 <li>Iniciar Sesion</li>
