@@ -7,16 +7,16 @@
 <tr align="center">
 <td> 1 </td>
 <td>Crear Post</td>
-<td>Crear una nueva post o documento en la plataforma Ghost con un título y contenido específico.</td>
+<td align="justify">Crear una nueva post o documento en la plataforma Ghost con un título y contenido específico.</td>
 </tr>
 <tr align="center">
 <td> 2 </td>
 <td>Crear Pagina</td>
-<td>Crear una nueva pagina para un blog dentro de la aplicacion para ghost</td>
+<td align="justify">Crear una nueva pagina para un blog dentro de la aplicacion para ghost</td>
 </tr>
 <tr align="center">
-<td> 2 </td>
+<td> 3 </td>
 <td>Crear Tags</td>
-<td>Crear un nuevo tags que va ser usado para distinguir paginas y post dentro de ghost</td>
+<td align="justify">Crear un nuevo tags que va ser usado para distinguir paginas y post dentro de ghost</td>
 </tr>
 </table>
