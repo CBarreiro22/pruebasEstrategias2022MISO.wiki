@@ -17,6 +17,8 @@
 <li>Seleccionar Preview</li>
 </ul>
 </td>
-<td></td>
+<td>
+Aleatorio
+</td>
 </tr>
 </table>
