@@ -52,14 +52,19 @@ Aleatorio
 <td> Aleatorio </td>
 </tr>
 <tr align="center">
-<td></td>
+<td><a href="https://github.com/CBarreiro22/pruebasEstrategias2022MISO/wiki/Listado-de-funcionalidades">1</a></td>
 <td>E04</td>
 <td align="left">
 <ul>
-<li></li>
+<li>Iniciar Sesion</li>
+<li>Seleccionar Post</li>
+<li>Seleccionar Nuevo Post</li>
+<li>Escribir Titulo</li>
+<li>Escribir Contenido con mas de 100 palabras</li>
+<li>Seleccionar Preview</li>
 </ul>
 </td>
-<td></td>
+<td>Aleatorio</td>
 </tr>
 <tr align="center">
 <td></td>
