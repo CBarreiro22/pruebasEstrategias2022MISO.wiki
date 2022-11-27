@@ -11,6 +11,5 @@
 
 ## Infomación
 
-[Listado 120 escenarios de prueba](Listado_120_escenarios_de_prueba)
 
 [Listado de funcionalidades](Listado_de_funcionalidades)
