@@ -4,12 +4,9 @@ Para el uso de herramientas de generación de datos se realizaron 120 escenarios
 ## Pool de datos a-priori
 En la generación de datos de esta técnica generamos diferentes archivos .JSON con la ayuda de Mockaroo, para ello creamos un schema que contiene los tipos de datos que se utilizaran en las pruebas.
 
-<img width="1180" alt="Captura de pantalla 2022-11-27 a la(s) 9 52 07 p m" src="https://user-images.githubusercontent.com/111303095/204181346-203fc3d6-05df-4eb0-adcc-ff4e23504ad1.png">
-
-
 En la imagen se observa que se generaron datos de diferentes tipos.
 
-```INgresar IMagen json```
+<img width="1180" alt="Captura de pantalla 2022-11-27 a la(s) 9 52 07 p m" src="https://user-images.githubusercontent.com/111303095/204181346-203fc3d6-05df-4eb0-adcc-ff4e23504ad1.png">
 
 ## Pool de datos (pseudo) aleatorio dinámico
 En la generación de datos de esta técnica usamos un acercamiento muy parecido a Pool de datos a-priori utilizando Mockaroo como herramienta principal, de igual forma, generamos un schema que define los tipos de datos que se utilizarán en las pruebas.
