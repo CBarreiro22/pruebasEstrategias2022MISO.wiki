@@ -18,6 +18,9 @@ Se configuró el siguiente esquema en mockaro.
 
 posteriormente se configuró un API para que se invocará durante la prueba.
 sample test.
+```
+https://api.mockaroo.com/api/a1e06630?count=2&key=dcedeee0
+```
 
 ejemplo:
 ```json
